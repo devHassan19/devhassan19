@@ -1,83 +1,83 @@
-# 👋 Hi, I'm Hasan Ali
+# 👨‍💻 Hasan Ali
+### Java Backend Developer · Spring Boot · Full-Stack Developer
 
-### Java Backend Developer | Spring Boot | Full-Stack Developer
+<p align="center">
+  <a href="https://profile.devhassan.cc">🌐 Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/hassan-ali01/">LinkedIn</a> ·
+  <a href="mailto:devhassan19@gmail.com">Email</a> ·
+  <a href="https://github.com/devHassan19">GitHub</a>
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://profile.devhassan.cc](https://profile.devhassan.cc)">
-&#x20;   \<img src="[https://img.shields.io/badge/🌐\_Portfolio-Visit_My_Website-6366f1?style=for-the-badge](https://img.shields.io/badge/🌐_Portfolio-Visit_My_Website-6366f1?style=for-the-badge)" alt="Portfolio" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:devhassan19\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/hassan-ali01/](https://www.linkedin.com/in/hassan-ali01/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-Backend_Development-orange?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Boot-REST_APIs-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bahrain-Developer-6366f1?style=flat-square" />
+</p>
 
 ---
 
-## 💻 About Me
+## `01` — About Me
 
-Software Engineer from **Bahrain** with 1+ year of professional experience building, integrating, and deploying web applications.
+I'm a Software Engineer from **Bahrain** with 1+ year of professional experience building, integrating, and deploying web applications.
 
-My primary focus is **Backend Development using Java and Spring Boot**, with additional experience in Full-Stack Development.
+I focus on developing reliable backend applications using **Java and Spring Boot**, while also working across the full stack when needed.
 
-- 🔭 Building backend services and RESTful APIs
-- ☕ Developing applications using Java and Spring Boot
-- 🔐 Implementing authentication and authorization with Spring Security
-- 🗄️ Working with PostgreSQL, MySQL, and MongoDB
-- 🌐 Building full-stack applications with React and Node.js
+- ☕ Building backend applications with Java and Spring Boot
+- 🔐 Implementing authentication and authorization using Spring Security
+- 🔗 Designing and integrating RESTful APIs
+- 🗄️ Working with SQL and NoSQL databases
+- 🌐 Developing full-stack applications with React and Node.js
 - ⚙️ Exploring Microservices, Docker, Kafka, AWS, and CI/CD
 
 ---
 
-## 🧰 Technologies & Tools
+## `02` — Tech Stack
 
-### Backend
+**Backend**
 
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 
+**Frontend**
 
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
+**Databases**
 
-\
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
+**Tools & DevOps**
 
-### Frontend
-
-
-
-
-\
-
-
-### Databases
-
-
-\
-
-
-### DevOps & Tools
-
-
-
-
-
-
-
-\
-
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ---
 
-## 🚀 Featured Projects
+## `03` — Featured Projects
 
 ### 🏫 Institute Management System
 
 **Java · Spring Boot · Spring Security · PostgreSQL · Microservices**
 
-A microservices-based management system for students, instructors, courses, classes, and enrollments, with secure authentication.
+A microservices-based system for managing students, instructors, courses, classes, and enrollments, with secure authentication.
 
-
+[![View Source Code](https://img.shields.io/badge/VIEW_SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/devHassan19/Institute-Management-)
 
 ### 🌟 Mahara
 
@@ -85,7 +85,7 @@ A microservices-based management system for students, instructors, courses, clas
 
 A full-stack platform for showcasing and discovering services and skills.
 
-
+[![Live Demo](https://img.shields.io/badge/VIEW_LIVE_DEMO-6366f1?style=for-the-badge&logo=vercel&logoColor=white)](https://mahara-front-end.vercel.app/)
 
 ### 💬 Y — Social Media Platform
 
@@ -93,7 +93,7 @@ A full-stack platform for showcasing and discovering services and skills.
 
 A social media application featuring posts, likes, and comments.
 
-
+[![Live Demo](https://img.shields.io/badge/VIEW_LIVE_DEMO-6366f1?style=for-the-badge&logo=vercel&logoColor=white)](https://y-back-ag9a.vercel.app/)
 
 ### 🏦 Bank Management System
 
@@ -115,20 +115,29 @@ A weather application that retrieves weather information using the OpenWeather A
 
 ---
 
-## 📊 GitHub Overview
+## `04` — GitHub Statistics
 
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=devhassan19&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=devhassan19\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=devhassan19&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=devhassan19\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=devhassan19&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">   \<img width="70%" src="[https://streak-stats.demolab.com?user=devhassan19&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=devhassan19\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=devhassan19&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=devhassan19&theme=tokyonight&hide_border=true)
 
 ---
 
-## 📫 Let's Connect
+## `05` — Let's Connect
 
-\<p align="center">   \<a href="[https://profile.devhassan.cc](https://profile.devhassan.cc)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-6366f1?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio" />   \</a>   \<a href="[https://www.linkedin.com/in/hassan-ali01/](https://www.linkedin.com/in/hassan-ali01/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="[https://github.com/devHassan19](https://github.com/devHassan19)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a>   \<a href="mailto\:devhassan19\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   \</a> \</p>
+<p align="center">
+  <a href="https://profile.devhassan.cc">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/hassan-ali01/">LinkedIn</a> ·
+  <a href="mailto:devhassan19@gmail.com">Email</a> ·
+  <a href="https://github.com/devHassan19">GitHub</a>
+</p>
 
-\<p align="center">   \<b>📍 Bahrain · Java Backend Developer · Always Building & Learning\</b> \</p>
+<p align="center">
+  <b>Building. Learning. Improving. One commit at a time.</b>
+</p>
 
-\<p align="center">
-&#x20; \<i>Thanks for visiting my profile. Feel free to explore my projects and connect!\</i>
-\</p>
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
