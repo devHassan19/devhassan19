@@ -1,48 +1,51 @@
-# 👨‍💻 Hasan Ali
-### Java Backend Developer · Spring Boot · Full-Stack Developer
+# Hasan Ali
+### Java Backend Developer | Spring Boot | Full-Stack Developer
 
-<p align="center">
-  <a href="https://profile.devhassan.cc">🌐 Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/hassan-ali01/">LinkedIn</a> ·
-  <a href="mailto:devhassan19@gmail.com">Email</a> ·
+<p align="left">
+  <a href="https://profile.devhassan.cc">🌐 Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/hassan-ali01/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:devhassan19@gmail.com">Email</a> &nbsp;·&nbsp;
   <a href="https://github.com/devHassan19">GitHub</a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-Backend_Development-orange?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Boot-REST_APIs-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bahrain-Developer-6366f1?style=flat-square" />
-</p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ---
 
-## `01` — About Me
+## 01 / PROFILE
 
-I'm a Software Engineer from **Bahrain** with 1+ year of professional experience building, integrating, and deploying web applications.
+Software Engineer based in **Bahrain**, with 1+ year of professional experience building, integrating, and deploying web applications.
 
-I focus on developing reliable backend applications using **Java and Spring Boot**, while also working across the full stack when needed.
+I specialize in **Backend Development with Java and Spring Boot**, focusing on building reliable APIs, secure applications, and maintainable backend systems.
 
-- ☕ Building backend applications with Java and Spring Boot
-- 🔐 Implementing authentication and authorization using Spring Security
-- 🔗 Designing and integrating RESTful APIs
-- 🗄️ Working with SQL and NoSQL databases
-- 🌐 Developing full-stack applications with React and Node.js
-- ⚙️ Exploring Microservices, Docker, Kafka, AWS, and CI/CD
+My experience also includes Full-Stack Development, database design, third-party integrations, and application deployment.
+
+**Currently focused on:**
+- Building RESTful APIs and backend services
+- Java, Spring Boot, and Spring Security
+- Authentication, authorization, and database design
+- Microservices and event-driven architecture
+- Docker, Kafka, AWS, and CI/CD
+- Full-Stack development with React and Node.js
 
 ---
 
-## `02` — Tech Stack
+## 02 / TECHNICAL SKILLS
 
-**Backend**
+**BACKEND**
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 
-**Frontend**
+**FRONTEND**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -50,13 +53,13 @@ I focus on developing reliable backend applications using **Java and Spring Boot
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
-**Databases**
+**DATABASES**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
-**Tools & DevOps**
+**TOOLS & INFRASTRUCTURE**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
@@ -69,75 +72,70 @@ I focus on developing reliable backend applications using **Java and Spring Boot
 
 ---
 
-## `03` — Featured Projects
+## 03 / SELECTED PROJECTS
 
-### 🏫 Institute Management System
+### 01. Institute Management System
+**Java · Spring Boot · Spring Security · PostgreSQL · Kafka · Docker · AWS**
 
-**Java · Spring Boot · Spring Security · PostgreSQL · Microservices**
+A microservices-based application for managing students, instructors, courses, classes, and enrollments. Includes authentication, service communication, and event-driven notifications.
 
-A microservices-based system for managing students, instructors, courses, classes, and enrollments, with secure authentication.
+→ [Explore Repository](https://github.com/devHassan19/Institute-Management-)
 
-[![View Source Code](https://img.shields.io/badge/VIEW_SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/devHassan19/Institute-Management-)
-
-### 🌟 Mahara
-
+### 02. Mahara
 **React · Node.js · MongoDB**
 
 A full-stack platform for showcasing and discovering services and skills.
 
-[![Live Demo](https://img.shields.io/badge/VIEW_LIVE_DEMO-6366f1?style=for-the-badge&logo=vercel&logoColor=white)](https://mahara-front-end.vercel.app/)
+→ [Explore Live Application](https://mahara-front-end.vercel.app/)
 
-### 💬 Y — Social Media Platform
-
+### 03. Y — Social Media Platform
 **React · Node.js · MongoDB**
 
 A social media application featuring posts, likes, and comments.
 
-[![Live Demo](https://img.shields.io/badge/VIEW_LIVE_DEMO-6366f1?style=for-the-badge&logo=vercel&logoColor=white)](https://y-back-ag9a.vercel.app/)
+→ [Explore Live Application](https://y-back-ag9a.vercel.app/)
 
-### 🏦 Bank Management System
-
+### 04. Bank Management System
 **Java**
 
 A banking application for managing customer accounts, transactions, deposits, and withdrawals.
 
-### 👥 Clients Management System
-
+### 05. Clients Management System
 **PHP · MySQL · JavaScript**
 
-A CRUD-based application for managing client information.
+A CRUD-based application for managing client information and database operations.
 
-### 🌤️ Zip Weather
-
-**JavaScript · Node.js · Axios**
+### 06. Zip Weather
+**JavaScript · Node.js · Axios · OpenWeather API**
 
 A weather application that retrieves weather information using the OpenWeather API.
 
 ---
 
-## `04` — GitHub Statistics
+## 04 / GITHUB
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=devhassan19&show_icons=true&theme=tokyonight&hide_border=true)
+Explore my repositories, development work, and projects:
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=devhassan19&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=devhassan19&theme=tokyonight&hide_border=true)
+- [GitHub Profile](https://github.com/devHassan19)
+- [Institute Management System](https://github.com/devHassan19/Institute-Management-)
 
 ---
 
-## `05` — Let's Connect
+## 05 / LET'S CONNECT
+
+Interested in software engineering, backend development, and building useful applications.
+
+Feel free to reach out for professional opportunities, collaboration, or technical discussions.
+
+| Platform | Link |
+|:--|:--|
+| Portfolio | [profile.devhassan.cc](https://profile.devhassan.cc) |
+| LinkedIn | [Hasan Ali](https://www.linkedin.com/in/hassan-ali01/) |
+| GitHub | [devHassan19](https://github.com/devHassan19) |
+| Email | [devhassan19@gmail.com](mailto:devhassan19@gmail.com) |
 
 <p align="center">
-  <a href="https://profile.devhassan.cc">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/hassan-ali01/">LinkedIn</a> ·
-  <a href="mailto:devhassan19@gmail.com">Email</a> ·
-  <a href="https://github.com/devHassan19">GitHub</a>
-</p>
-
-<p align="center">
-  <b>Building. Learning. Improving. One commit at a time.</b>
-</p>
-
-<p align="center">
-  ⭐ Thanks for visiting my profile!
+  <b>BUILD • LEARN • IMPROVE</b>
+  <br />
+  <sub>Thanks for visiting my profile.</sub>
 </p>
