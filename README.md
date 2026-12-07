@@ -1,32 +1,129 @@
-<h1 align="center">Hi 👋, I'm Hasan Ali</h1>
-<h3 align="center">A Full Stack Developer From Bahrain</h3>
+# 👋 Hi, I'm Hasan Ali
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=devhassan19&label=Profile%20views&color=0e75b6&style=flat" alt="devhassan19" /> </p>
+### Java Backend Developer | Spring Boot | Full-Stack Developer
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=devhassan19" alt="devhassan19" /></a> </p>
+\<p align="center">
+&#x20; \<a href="[https://profile.devhassan.cc](https://profile.devhassan.cc)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit%20My%20Website-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20My%20Website-6366f1?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:devhassan19\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/hassan-ali01/](https://www.linkedin.com/in/hassan-ali01/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
-- 🔭 I’m currently working on [Mahara](https://mahara-front-end.vercel.app/)
+---
 
-- 🌱 I’m currently learning **React - Node js - Java - Python - MongoDB - MySql**
+## 🚀 About Me
 
-- 🔭 I’m currently working on [Y](https://y-back-ag9a.vercel.app/)
+I'm a Software Engineer from Bahrain with **1+ year of professional experience** building, integrating, and deploying web applications.
 
-- 👨‍💻 All of my projects are available at [https://profile.devhassan.cc/](https://profile.devhassan.cc/)
+My main focus is **Backend Development with Java and Spring Boot**, while also having hands-on experience in Full-Stack Development using React, Node.js, and MongoDB.
 
-- 📫 How to reach me **devhassan19@gmail.com**
+- 💻 Backend development with Java, Spring Boot, and Spring Security.
+- 🔗 Building and integrating RESTful APIs.
+- 🗄️ Working with relational and NoSQL databases.
+- 🌐 Developing full-stack applications using React and Node.js.
+- ⚙️ Exploring Microservices, Docker, Kafka, and AWS.
+- 📚 Always learning and improving my software engineering skills.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/hassan-ali01/?originalsubdomain=bh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/hassan-ali01/?originalsubdomain=bh" height="30" width="40" /></a>
-<a href="https://fb.com/hassankoo19" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="hassankoo19" height="30" width="40" /></a>
-<a href="https://instagram.com/hassankoo_19" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="hassankoo_19" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+## 🛠️ Tech Stack
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=devhassan19&show_icons=true&locale=en&layout=compact" alt="devhassan19" /></p>
+### Backend Development
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=devhassan19&show_icons=true&locale=en" alt="devhassan19" /></p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,spring,nodejs,express,php,laravel](https://skillicons.dev/icons?i=java,spring,nodejs,express,php,laravel)" />
+\</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=devhassan19&" alt="devhassan19" /></p>
+### Frontend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,js,html,css,bootstrap](https://skillicons.dev/icons?i=react,js,html,css,bootstrap)" />
+\</p>
+
+### Databases
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb](https://skillicons.dev/icons?i=postgres,mysql,mongodb)" />
+\</p>
+
+### Tools & DevOps
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,docker,kafka,aws,jenkins,postman,linux](https://skillicons.dev/icons?i=git,github,docker,kafka,aws,jenkins,postman,linux)" />
+\</p>
+
+---
+
+## 💼 Featured Projects
+
+### 🏫 Institute Management System
+
+**Java | Spring Boot | Spring Security | PostgreSQL | Microservices**
+
+A backend system designed to manage students, instructors, courses, classes, and enrollments, with secure authentication and microservices architecture.
+
+[View Project on GitHub](https://github.com/devHassan19/Institute-Management-)
+
+### 🌟 Mahara
+
+**React | Node.js | MongoDB**
+
+A full-stack platform for showcasing and discovering services and skills, with CRUD functionality.
+
+[Live Demo](https://mahara-front-end.vercel.app/)
+
+### 💬 Y – Social Media Platform
+
+**React | Node.js | MongoDB**
+
+A social media application featuring posts, likes, and comments.
+
+[Live Demo](https://y-back-ag9a.vercel.app/)
+
+### 🏦 Bank Management System
+
+**Java**
+
+A banking application for managing customer accounts, transactions, deposits, and withdrawals.
+
+### 👥 Clients Management System
+
+**PHP | MySQL | JavaScript**
+
+A CRUD-based application for managing client information with MySQL integration.
+
+### 🌤️ Zip Weather
+
+**JavaScript | Node.js | Axios**
+
+A weather application that retrieves real-time weather information using the OpenWeather API.
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=devhassan19&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=devhassan19\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="Hasan's GitHub Stats" />
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=devhassan19&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=devhassan19\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=devhassan19&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=devhassan19\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" />
+\</p>
+
+---
+
+## 🤝 Connect With Me
+
+\<p align="center">   \<a href="[https://profile.devhassan.cc](https://profile.devhassan.cc)">     \<img src="[https://img.shields.io/badge/Portfolio-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-6366f1?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/hassan-ali01/](https://www.linkedin.com/in/hassan-ali01/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/devHassan19](https://github.com/devHassan19)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="mailto\:devhassan19\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+
+\<p align="center">   📍 Bahrain | 💻 Software Engineer | 🚀 Always Building & Learning \</p>
+
+\<p align="center">
+&#x20; \<i>Thanks for visiting my profile! Feel free to explore my repositories and connect with me.\</i>
+\</p>
